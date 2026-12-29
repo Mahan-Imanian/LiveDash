@@ -106,6 +106,10 @@ The unit tests run TypeScript directly with `node --test`:
 
 There are no browser tests in CI; the reader, layout and keyboard use are checked by hand. Project layout and ground rules are in [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 
+## Support LiveDash
+
+LiveDash is free to use. If it helps you, you can support its development through [GitHub Sponsors](https://github.com/sponsors/Mahan-Imanian) or [Buy Me a Coffee](https://buymeacoffee.com/mahan.imanian).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Bundled third-party licences, including the Yantramanav font (SIL Open Font License), are in [public/THIRD_PARTY_NOTICES.txt](public/THIRD_PARTY_NOTICES.txt).
